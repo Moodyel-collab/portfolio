@@ -21,6 +21,8 @@
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <script type="module" crossorigin src="./assets/index-CIG8-EB3.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-Btusdbqn.css">
+    <link rel="stylesheet" href="./assets/moodle-gallery.css" />
+    <script defer src="./assets/moodle-gallery.js"></script>
   </head>
   <body>
     <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -170,48 +172,83 @@
               </dl>
             </article>
 
-            <article class="card project-card" aria-labelledby="projet-moodle">
+            <article class="card project-card project-moodle" aria-labelledby="projet-moodle">
               <header class="project-head">
-                <p class="project-org">Université Clermont Auvergne</p>
+                <p class="project-org">Projet universitaire · CIFOR</p>
                 <h3 id="projet-moodle">Module e-learning sur Moodle</h3>
               </header>
-              <figure
-                class="shot"
-                data-capture=""
-                data-alt="Capture du module e-learning conçu sur Moodle."
-              >
-                <div class="shot-placeholder">
-                  <span>Captures à venir</span>
+              <figure class="moodle-gallery" data-gallery aria-label="Galerie du module e-learning Moodle">
+                <a class="gallery-main" href="./projets/moodle/01-accueil.webp" data-gallery-open>
+                  <img data-gallery-image src="./projets/moodle/01-accueil.webp" width="1388" height="453" alt="Accueil du module CIFOR sur Moodle, avec les sections Onboarding, Profilage et exploration modulaire, et Évaluation et certification." loading="lazy" decoding="async" />
+                  <span class="gallery-zoom" aria-hidden="true">Agrandir</span><span class="visually-hidden">Agrandir la capture</span>
+                </a>
+                <figcaption class="gallery-caption">
+                  <span aria-live="polite"><strong data-gallery-caption>Accueil du module</strong> <span data-gallery-count>1 / 7</span></span>
+                  <span class="gallery-nav" hidden data-gallery-controls>
+                    <button type="button" data-gallery-prev aria-label="Capture précédente">&#8249;</button>
+                    <button type="button" data-gallery-next aria-label="Capture suivante">&#8250;</button>
+                  </span>
+                </figcaption>
+                <div class="gallery-thumbs" hidden data-gallery-controls role="group" aria-label="Choisir une capture du module">
+                  <button type="button" class="gallery-thumb" data-gallery-index="0" data-src="./projets/moodle/01-accueil.webp" data-alt="Accueil du module CIFOR sur Moodle, avec les sections Onboarding, Profilage et exploration modulaire, et Évaluation et certification." data-caption="Accueil du module" data-width="1388" data-height="453" aria-label="Afficher la capture 1 sur 7 : Accueil du module" aria-pressed="true">
+                    <img src="./projets/moodle/01-accueil.webp" alt="" width="1388" height="453" loading="lazy" decoding="async" />
+                  </button>
+                  <button type="button" class="gallery-thumb" data-gallery-index="1" data-src="./projets/moodle/02-verification-technique.webp" data-alt="Page d’accueil du CIFOR invitant l’apprenant à lancer la vérification technique H5P avant son parcours personnalisé." data-caption="Onboarding : vérification technique" data-width="1400" data-height="875" aria-label="Afficher la capture 2 sur 7 : Onboarding : vérification technique" aria-pressed="false">
+                    <img src="./projets/moodle/02-verification-technique.webp" alt="" width="1400" height="875" loading="lazy" decoding="async" />
+                  </button>
+                  <button type="button" class="gallery-thumb" data-gallery-index="2" data-src="./projets/moodle/03-video-bienvenue.webp" data-alt="Vidéo de bienvenue au CIFOR, avec téléchargement de la vidéo en MP4 et de la transcription en PDF, et transcription textuelle." data-caption="Vidéo de bienvenue" data-width="1400" data-height="844" aria-label="Afficher la capture 3 sur 7 : Vidéo de bienvenue" aria-pressed="false">
+                    <img src="./projets/moodle/03-video-bienvenue.webp" alt="" width="1400" height="844" loading="lazy" decoding="async" />
+                  </button>
+                  <button type="button" class="gallery-thumb" data-gallery-index="3" data-src="./projets/moodle/04-parcours-personnalise.webp" data-alt="Page présentant le parcours personnalisé du CIFOR, adapté aux choix de l’apprenant et conçu pour être accessible." data-caption="Présentation du parcours personnalisé" data-width="1400" data-height="860" aria-label="Afficher la capture 4 sur 7 : Présentation du parcours personnalisé" aria-pressed="false">
+                    <img src="./projets/moodle/04-parcours-personnalise.webp" alt="" width="1400" height="860" loading="lazy" decoding="async" />
+                  </button>
+                  <button type="button" class="gallery-thumb" data-gallery-index="4" data-src="./projets/moodle/05-profilage.webp" data-alt="Question de profilage : l’apprenant choisit sa priorité entre le terrain et le geste, le temps et la mobilité, ou l’analyse et les tendances." data-caption="Profilage des apprenants" data-width="1400" data-height="492" aria-label="Afficher la capture 5 sur 7 : Profilage des apprenants" aria-pressed="false">
+                    <img src="./projets/moodle/05-profilage.webp" alt="" width="1400" height="492" loading="lazy" decoding="async" />
+                  </button>
+                  <button type="button" class="gallery-thumb" data-gallery-index="5" data-src="./projets/moodle/06-podcast.webp" data-alt="Page « Apprendre en mobilité » présentant un podcast de six minutes, accessible sur ordinateur et sur smartphone." data-caption="Podcast pour apprendre en mobilité" data-width="1400" data-height="874" aria-label="Afficher la capture 6 sur 7 : Podcast pour apprendre en mobilité" aria-pressed="false">
+                    <img src="./projets/moodle/06-podcast.webp" alt="" width="1400" height="874" loading="lazy" decoding="async" />
+                  </button>
+                  <button type="button" class="gallery-thumb" data-gallery-index="6" data-src="./projets/moodle/07-infographie.webp" data-alt="Infographie interactive H5P comportant trois zones cliquables qui présentent des astuces pour apprendre en mobilité." data-caption="Infographie interactive H5P" data-width="1400" data-height="856" aria-label="Afficher la capture 7 sur 7 : Infographie interactive H5P" aria-pressed="false">
+                    <img src="./projets/moodle/07-infographie.webp" alt="" width="1400" height="856" loading="lazy" decoding="async" />
+                  </button>
                 </div>
+                <noscript>
+                  <ul class="gallery-noscript">
+                    <li><a href="./projets/moodle/01-accueil.webp">Accueil du module</a></li>
+                    <li><a href="./projets/moodle/02-verification-technique.webp">Onboarding : vérification technique</a></li>
+                    <li><a href="./projets/moodle/03-video-bienvenue.webp">Vidéo de bienvenue</a></li>
+                    <li><a href="./projets/moodle/04-parcours-personnalise.webp">Présentation du parcours personnalisé</a></li>
+                    <li><a href="./projets/moodle/05-profilage.webp">Profilage des apprenants</a></li>
+                    <li><a href="./projets/moodle/06-podcast.webp">Podcast pour apprendre en mobilité</a></li>
+                    <li><a href="./projets/moodle/07-infographie.webp">Infographie interactive H5P</a></li>
+                  </ul>
+                </noscript>
               </figure>
               <dl class="project-facts">
-                <div>
+                <div class="fact-context">
                   <dt>Contexte</dt>
-                  <dd>
-                    Conception et intégration d'un module e-learning sur Moodle,
-                    dans le cadre du master.
-                  </dd>
+                  <dd>Dans le cadre de mon master, j'ai conçu et intégré sur Moodle un module e-learning pour le CIFOR, un centre de formation fictif créé pour ce projet universitaire.</dd>
                 </div>
-                <div>
+                <div class="fact-role">
                   <dt>Mon rôle</dt>
-                  <dd>Conceptrice et intégratrice du module.</dd>
+                  <dd>Conceptrice et intégratrice du module, de la scénarisation du parcours jusqu'à la configuration des accès conditionnels et à l'intégration des ressources.</dd>
                 </div>
-                <div>
+                <div class="fact-process">
                   <dt>Démarche</dt>
                   <dd>
-                    Conception du module, puis intégration sur Moodle, avec des
-                    activités interactives.
+                    <p>Le module commence par une phase d'accueil (onboarding), avec une vérification technique du matériel et une vidéo de bienvenue accompagnée de sa transcription téléchargeable.</p>
+                    <p><strong>J'ai mis en place une étape de profilage des apprenants.</strong> Chacun choisit sa priorité : « Le Terrain / Le geste », « Le Temps / La mobilité » ou « L'analyse / Les tendances ». Le parcours personnalisé s'adapte à ce choix, et les sections se débloquent selon les conditions configurées dans Moodle.</p>
+                    <p>J'ai intégré des ressources modulaires, dont un podcast pour apprendre en mobilité et une infographie interactive H5P. Le parcours se termine par une section « Évaluation &amp; Certification ».</p>
+                    <p>J'ai conçu ce module dans le souci de l'accessibilité, selon les critères WCAG AA, avec une navigation au clavier.</p>
                   </dd>
                 </div>
-                <div>
+                <div class="fact-tools">
                   <dt>Outils</dt>
-                  <dd>Moodle, H5P.</dd>
+                  <dd>Moodle, H5P, vidéo, podcast.</dd>
                 </div>
-                <div>
+                <div class="fact-result">
                   <dt>Résultat</dt>
-                  <dd>
-                    Module conçu et intégré sur Moodle dans le cadre du master.
-                  </dd>
+                  <dd>Un parcours personnalisé et accessible, de l'accueil de l'apprenant jusqu'à l'évaluation et à la certification.</dd>
                 </div>
               </dl>
             </article>
@@ -345,5 +382,16 @@
         >
       </div>
     </footer>
+  <dialog class="gallery-dialog" data-gallery-dialog aria-label="Capture agrandie du module Moodle">
+      <div class="gallery-dialog-bar">
+        <p data-dialog-caption aria-live="polite"></p>
+        <button type="button" data-dialog-close aria-label="Fermer la capture agrandie">Fermer ✕</button>
+      </div>
+      <img data-dialog-image alt="" />
+      <div class="gallery-dialog-nav">
+        <button type="button" data-dialog-prev>&#8249; Précédente</button>
+        <button type="button" data-dialog-next>Suivante &#8250;</button>
+      </div>
+    </dialog>
   </body>
 </html>
