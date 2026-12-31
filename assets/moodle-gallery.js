@@ -1,10 +1,19 @@
 (() => {
-  const gallery = document.querySelector('[data-gallery]');
-  if (!gallery) return;
+  const baseDialog = document.querySelector('[data-gallery-dialog]');
+  if (!baseDialog) return;
+  document.querySelectorAll('[data-gallery]').forEach((gallery, galleryIndex) => {
   const thumbs = [...gallery.querySelectorAll('[data-gallery-index]')];
   const main = gallery.querySelector('[data-gallery-image]');
   const open = gallery.querySelector('[data-gallery-open]');
-  const dialog = document.querySelector('[data-gallery-dialog]');
+  const dialog = galleryIndex === 0 ? baseDialog : baseDialog.cloneNode(true);
+    if (galleryIndex > 0) baseDialog.parentNode.appendChild(dialog);
+    if (gallery.dataset.galleryLightbox) {
+      dialog.setAttribute('aria-label', gallery.dataset.galleryLightbox);
+    } else if (galleryIndex > 0) {
+      dialog.setAttribute('aria-label', gallery.classList.contains('moodle-gallery') && gallery.closest('.project-moodle')
+        ? 'Capture agrandie du module Moodle'
+        : 'Capture agrandie : ' + (gallery.getAttribute('aria-label') || 'projet'));
+    }
   const dialogImage = dialog.querySelector('[data-dialog-image]');
   let current = 0;
 
@@ -77,5 +86,6 @@
         select(current + (dx < 0 ? 1 : -1));
       }
     }, {passive:true});
+  });
   });
 })();
