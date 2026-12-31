@@ -4,14 +4,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Moody El Joussi · Ingénieure pédagogique digital learning</title>
-    <meta
-      name="description"
-      content="Portfolio de Moody El Joussi, ingénieure pédagogique digital learning. Du terrain à la formation, pour le terrain. 12 ans d'expertise supply chain internationale."
-    />
+    <meta name="description" content="Portfolio de Moody El Joussi, ingénieure pédagogique digital learning. Du terrain à la formation, pour le terrain. 12 ans d'expertise supply chain internationale." />
     <meta name="author" content="Moody El Joussi" />
     <meta name="theme-color" content="#45566A" />
     <meta property="og:title" content="Moody El Joussi · Ingénieure pédagogique digital learning" />
-    <meta property="og:description" content="Du terrain à la formation, pour le terrain. Portfolio de Moody El Joussi, ingénieure pédagogique digital learning." />
+    <meta property="og:description" content="Portfolio de Moody El Joussi, ingénieure pédagogique digital learning. Du terrain à la formation, pour le terrain. 12 ans d'expertise supply chain internationale." />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="./og.jpg" />
     <meta property="og:image:type" content="image/jpeg" />
@@ -20,13 +17,11 @@
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <script type="module" crossorigin src="./assets/index-CIG8-EB3.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Btusdbqn.css">
-    <link rel="stylesheet" href="./assets/moodle-gallery.css" />
-    <script defer src="./assets/moodle-gallery.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Btusdbqn.css" />
+    <link rel="stylesheet" href="./assets/portfolio.css" />
   </head>
   <body>
     <a class="skip-link" href="#contenu">Aller au contenu</a>
-
     <header class="site-header">
       <div class="wrap header-inner">
         <a class="brand" href="#accueil">
@@ -36,20 +31,12 @@
             <span>Digital learning</span>
           </span>
         </a>
-
-        <button
-          class="nav-toggle"
-          type="button"
-          data-nav-toggle
-          aria-expanded="false"
-          aria-controls="navigation"
-        >
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="navigation">
           <span class="nav-toggle-bars" aria-hidden="true"></span>
           <span class="visually-hidden">Menu</span>
         </button>
-
         <nav class="site-nav" id="navigation" data-nav aria-label="Navigation principale">
-          <a href="#a-propos">À propos</a>
+          <a href="#accueil" aria-current="page">Accueil</a>
           <a href="#projets">Projets</a>
           <a href="#competences">Compétences</a>
           <a href="#parcours">Parcours</a>
@@ -57,7 +44,6 @@
         </nav>
       </div>
     </header>
-
     <main id="contenu">
       <section class="hero" id="accueil" aria-labelledby="hero-title">
         <div class="wrap hero-grid">
@@ -72,30 +58,21 @@
             <p class="hero-meta">12 ans d'expertise supply chain internationale</p>
             <div class="hero-actions">
               <a class="btn btn-primary" href="#projets">Voir mes projets</a>
-              <a
-                class="btn btn-ghost"
-                href="https://www.linkedin.com/in/moody-el-joussi/"
-                rel="noopener noreferrer"
-                target="_blank"
-                >Me contacter sur LinkedIn</a
-              >
+              <a class="btn btn-ghost" href="https://www.linkedin.com/in/moody-el-joussi/" rel="noopener noreferrer" target="_blank">LinkedIn</a>
             </div>
           </div>
           <figure class="hero-visual">
-            <img
-              src="./images/hero-parcours.jpg"
-              width="1214"
-              height="430"
-              alt="Illustration : des conteneurs logistiques mènent à un ordinateur de formation en ligne, puis à trois personnes qui gravissent des marches."
-            />
+            <img src="./images/hero-parcours.jpg" width="1214" height="430" alt="Illustration : des conteneurs logistiques mènent à un ordinateur de formation en ligne, puis à trois personnes qui gravissent des marches." />
           </figure>
         </div>
       </section>
 
       <section class="section" id="a-propos" aria-labelledby="apropos-title">
         <div class="wrap narrow">
-          <p class="section-kicker">Présentation</p>
-          <h2 id="apropos-title">À propos</h2>
+          <div class="section-head">
+            <p class="section-kicker">Présentation</p>
+            <h2 id="apropos-title">À propos</h2>
+          </div>
           <div class="card about-card">
             <p>
               Ingénieure pédagogique, je suis un fil constant&nbsp;: la formation.
@@ -115,250 +92,64 @@
 
       <section class="section section-alt" id="projets" aria-labelledby="projets-title">
         <div class="wrap">
-          <p class="section-kicker">Réalisations</p>
-          <h2 id="projets-title">Projets</h2>
-          <p class="section-lead">
-            Trois études de cas, présentées à partir du contexte, de mon rôle, de
-            la démarche, des outils et du résultat.
-          </p>
-
-          <div class="project-list">
-            <article class="card project-card is-featured project-cda" aria-labelledby="projet-cda">
-              <header class="project-head">
-                <p class="featured-badge">Projet phare</p>
-                <h3 id="projet-cda">Formation Concepteur Développeur d'Applications</h3>
-              </header>
-              <p class="gallery-intro">Extraits de plusieurs modules de la formation</p>
-              <figure class="moodle-gallery" data-gallery data-gallery-lightbox="Capture agrandie de la formation Concepteur Développeur d'Applications" aria-label="Galerie de la formation Concepteur Développeur d'Applications">
-                <a class="gallery-main" href="./projets/cda/01-introduction.webp" data-gallery-open>
-                  <img data-gallery-image src="./projets/cda/01-introduction.webp" width="1400" height="751" alt="Introduction du module « Introduction Essentielle : Comprendre le Trio HTML, CSS et JavaScript », avec une illustration de ces trois technologies." loading="lazy" decoding="async" />
-                  <span class="gallery-zoom" aria-hidden="true">Agrandir</span><span class="visually-hidden">Agrandir la capture</span>
-                </a>
-                <figcaption class="gallery-caption">
-                  <span aria-live="polite"><strong data-gallery-caption>Introduction et objectifs du module</strong> <span data-gallery-count>1 / 8</span></span>
-                  <span class="gallery-nav" hidden data-gallery-controls>
-                    <button type="button" data-gallery-prev aria-label="Capture précédente">&#8249;</button>
-                    <button type="button" data-gallery-next aria-label="Capture suivante">&#8250;</button>
-                  </span>
-                </figcaption>
-                <div class="gallery-thumbs" hidden data-gallery-controls role="group" aria-label="Choisir une capture de la formation">
-                  <button type="button" class="gallery-thumb" data-gallery-index="0" data-src="./projets/cda/01-introduction.webp" data-alt="Introduction du module « Introduction Essentielle : Comprendre le Trio HTML, CSS et JavaScript », avec une illustration de ces trois technologies." data-caption="Introduction et objectifs du module" data-width="1400" data-height="751" aria-label="Afficher la capture 1 sur 8 : Introduction et objectifs du module" aria-pressed="true">
-                    <img src="./projets/cda/01-introduction.webp" alt="" width="1400" height="751" loading="lazy" decoding="async" />
-                  </button>
-                  <button type="button" class="gallery-thumb" data-gallery-index="1" data-src="./projets/cda/02-objectifs.webp" data-alt="Bienvenue dans le monde du développement web moderne, suivi des quatre objectifs pédagogiques du module sur HTML, CSS et JavaScript." data-caption="Objectifs pédagogiques" data-width="1400" data-height="733" aria-label="Afficher la capture 2 sur 8 : Objectifs pédagogiques" aria-pressed="false">
-                    <img src="./projets/cda/02-objectifs.webp" alt="" width="1400" height="733" loading="lazy" decoding="async" />
-                  </button>
-                  <button type="button" class="gallery-thumb" data-gallery-index="2" data-src="./projets/cda/03-video.webp" data-alt="Vidéo explicative « Débuter en Développement Web », illustrée par des éléments liés au HTML et au CSS." data-caption="Vidéo explicative" data-width="1400" data-height="737" aria-label="Afficher la capture 3 sur 8 : Vidéo explicative" aria-pressed="false">
-                    <img src="./projets/cda/03-video.webp" alt="" width="1400" height="737" loading="lazy" decoding="async" />
-                  </button>
-                  <button type="button" class="gallery-thumb" data-gallery-index="3" data-src="./projets/cda/04-cartes-onglets.webp" data-alt="Activité de mémorisation sur HTML, CSS et JavaScript avec des cartes à retourner et des onglets interactifs." data-caption="Cartes à retourner et onglets interactifs" data-width="1400" data-height="748" aria-label="Afficher la capture 4 sur 8 : Cartes à retourner et onglets interactifs" aria-pressed="false">
-                    <img src="./projets/cda/04-cartes-onglets.webp" alt="" width="1400" height="748" loading="lazy" decoding="async" />
-                  </button>
-                  <button type="button" class="gallery-thumb" data-gallery-index="4" data-src="./projets/cda/05-quiz.webp" data-alt="Quiz de vérification sur le choix de la technologie permettant de changer la couleur d&#x27;un bouton lorsqu&#x27;on clique dessus." data-caption="Quiz de vérification" data-width="1400" data-height="761" aria-label="Afficher la capture 5 sur 8 : Quiz de vérification" aria-pressed="false">
-                    <img src="./projets/cda/05-quiz.webp" alt="" width="1400" height="761" loading="lazy" decoding="async" />
-                  </button>
-                  <button type="button" class="gallery-thumb" data-gallery-index="5" data-src="./projets/cda/06-association-html.webp" data-alt="Activité d&#x27;association entre des balises HTML sémantiques et leurs rôles dans une page web." data-caption="Association balises HTML / rôles" data-width="1400" data-height="774" aria-label="Afficher la capture 6 sur 8 : Association balises HTML / rôles" aria-pressed="false">
-                    <img src="./projets/cda/06-association-html.webp" alt="" width="1400" height="774" loading="lazy" decoding="async" />
-                  </button>
-                  <button type="button" class="gallery-thumb" data-gallery-index="6" data-src="./projets/cda/07-tri-cicd.webp" data-alt="Activité de glisser-déposer demandant d&#x27;associer un scénario à GitHub Actions, GitLab CI/CD, Jenkins ou CircleCI." data-caption="Tri par drag &amp; drop des outils CI/CD" data-width="1400" data-height="679" aria-label="Afficher la capture 7 sur 8 : Tri par drag &amp; drop des outils CI/CD" aria-pressed="false">
-                    <img src="./projets/cda/07-tri-cicd.webp" alt="" width="1400" height="679" loading="lazy" decoding="async" />
-                  </button>
-                  <button type="button" class="gallery-thumb" data-gallery-index="7" data-src="./projets/cda/08-securite-sql.webp" data-alt="Contenu expliquant les injections SQL, classées dans l&#x27;OWASP Top 10, à partir d&#x27;un exemple de requête vulnérable." data-caption="Contenu expert : injections SQL (OWASP)" data-width="1400" data-height="748" aria-label="Afficher la capture 8 sur 8 : Contenu expert : injections SQL (OWASP)" aria-pressed="false">
-                    <img src="./projets/cda/08-securite-sql.webp" alt="" width="1400" height="748" loading="lazy" decoding="async" />
-                  </button>
-                </div>
-                <noscript>
-                  <ul class="gallery-noscript">
-                    <li><a href="./projets/cda/01-introduction.webp">Introduction et objectifs du module</a></li>
-                    <li><a href="./projets/cda/02-objectifs.webp">Objectifs pédagogiques</a></li>
-                    <li><a href="./projets/cda/03-video.webp">Vidéo explicative</a></li>
-                    <li><a href="./projets/cda/04-cartes-onglets.webp">Cartes à retourner et onglets interactifs</a></li>
-                    <li><a href="./projets/cda/05-quiz.webp">Quiz de vérification</a></li>
-                    <li><a href="./projets/cda/06-association-html.webp">Association balises HTML / rôles</a></li>
-                    <li><a href="./projets/cda/07-tri-cicd.webp">Tri par drag &amp; drop des outils CI/CD</a></li>
-                    <li><a href="./projets/cda/08-securite-sql.webp">Contenu expert : injections SQL (OWASP)</a></li>
-                  </ul>
-                </noscript>
-              </figure>
-              <dl class="project-facts">
-                <div class="fact-context">
-                  <dt>Contexte</dt>
-                  <dd>Formation certifiante Concepteur Développeur d'Applications, conçue de bout en bout : 3 parties et 10 modules e-learning.</dd>
-                </div>
-                <div class="fact-role">
-                  <dt>Mon rôle</dt>
-                  <dd>Conception intégrale de la formation, de l'analyse à la scénarisation.</dd>
-                </div>
-                <div class="fact-process">
-                  <dt>Démarche</dt>
-                  <dd>Analyse du besoin et du référentiel, architecture du parcours en 3 parties et 10 modules, scénarisation puis production des modules sur Rise et intégration sur la plateforme LearnWorlds. Chaque module alterne objectifs clairs, contenus illustrés, vidéos explicatives et activités interactives : cartes à retourner, onglets, quiz de vérification, associations et tri par drag &amp; drop, des fondamentaux du web (HTML, CSS, JavaScript) jusqu'aux sujets avancés (CI/CD, cloud, sécurité des applications).</dd>
-                </div>
-                <div class="fact-tools">
-                  <dt>Outils</dt>
-                  <dd>Articulate Rise, LearnWorlds (LMS).</dd>
-                </div>
-                <div class="fact-result">
-                  <dt>Résultat</dt>
-                  <dd>Une formation certifiante complète de 10 modules interactifs, du référentiel jusqu'à l'intégration sur le LMS LearnWorlds.</dd>
-                </div>
-              </dl>
+          <div class="section-head">
+            <p class="section-kicker">Réalisations</p>
+            <h2 id="projets-title">Projets</h2>
+            <p class="section-lead">Trois études de cas, présentées à partir du contexte, de mon rôle, de la démarche, des outils et du résultat.</p>
+          </div>
+          <div class="project-grid">
+            <article class="card project-tile is-featured">
+              <a class="project-cover" href="./projets/cda.html" tabindex="-1" aria-hidden="true">
+                <img src="./projets/cda/01-introduction.webp" width="1400" height="751" alt="" loading="lazy" decoding="async" />
+              </a>
+              <div class="project-body">
+                <p class="project-kicker"><span class="featured-badge">Projet phare</span></p>
+                <h3><a href="./projets/cda.html">Formation Concepteur Développeur d'Applications</a></h3>
+                <p class="project-teaser">Formation certifiante conçue de bout en bout : 3 parties et 10 modules e-learning.</p>
+                <ul class="tag-list">
+                  <li>3 parties</li>
+                  <li>10 modules</li>
+                  <li>Articulate Rise</li>
+                  <li>LearnWorlds</li>
+                </ul>
+                <a class="case-cta" href="./projets/cda.html">Voir l'étude de cas <span aria-hidden="true">→</span></a>
+              </div>
             </article>
 
-            <article class="card project-card project-moodle" aria-labelledby="projet-moodle">
-              <header class="project-head">
-                <p class="project-org">Projet · CIFOR</p>
-                <h3 id="projet-moodle">Module e-learning sur Moodle</h3>
-              </header>
-              <figure class="moodle-gallery" data-gallery aria-label="Galerie du module e-learning Moodle">
-                <a class="gallery-main" href="./projets/moodle/01-accueil.webp" data-gallery-open>
-                  <img data-gallery-image src="./projets/moodle/01-accueil.webp" width="1388" height="453" alt="Accueil du module CIFOR sur Moodle, avec les sections Onboarding, Profilage et exploration modulaire, et Évaluation et certification." loading="lazy" decoding="async" />
-                  <span class="gallery-zoom" aria-hidden="true">Agrandir</span><span class="visually-hidden">Agrandir la capture</span>
-                </a>
-                <figcaption class="gallery-caption">
-                  <span aria-live="polite"><strong data-gallery-caption>Accueil du module</strong> <span data-gallery-count>1 / 7</span></span>
-                  <span class="gallery-nav" hidden data-gallery-controls>
-                    <button type="button" data-gallery-prev aria-label="Capture précédente">&#8249;</button>
-                    <button type="button" data-gallery-next aria-label="Capture suivante">&#8250;</button>
-                  </span>
-                </figcaption>
-                <div class="gallery-thumbs" hidden data-gallery-controls role="group" aria-label="Choisir une capture du module">
-                  <button type="button" class="gallery-thumb" data-gallery-index="0" data-src="./projets/moodle/01-accueil.webp" data-alt="Accueil du module CIFOR sur Moodle, avec les sections Onboarding, Profilage et exploration modulaire, et Évaluation et certification." data-caption="Accueil du module" data-width="1388" data-height="453" aria-label="Afficher la capture 1 sur 7 : Accueil du module" aria-pressed="true">
-                    <img src="./projets/moodle/01-accueil.webp" alt="" width="1388" height="453" loading="lazy" decoding="async" />
-                  </button>
-                  <button type="button" class="gallery-thumb" data-gallery-index="1" data-src="./projets/moodle/02-verification-technique.webp" data-alt="Page d’accueil du CIFOR invitant l’apprenant à lancer la vérification technique H5P avant son parcours personnalisé." data-caption="Onboarding : vérification technique" data-width="1400" data-height="875" aria-label="Afficher la capture 2 sur 7 : Onboarding : vérification technique" aria-pressed="false">
-                    <img src="./projets/moodle/02-verification-technique.webp" alt="" width="1400" height="875" loading="lazy" decoding="async" />
-                  </button>
-                  <button type="button" class="gallery-thumb" data-gallery-index="2" data-src="./projets/moodle/03-video-bienvenue.webp" data-alt="Vidéo de bienvenue au CIFOR, avec téléchargement de la vidéo en MP4 et de la transcription en PDF, et transcription textuelle." data-caption="Vidéo de bienvenue" data-width="1400" data-height="844" aria-label="Afficher la capture 3 sur 7 : Vidéo de bienvenue" aria-pressed="false">
-                    <img src="./projets/moodle/03-video-bienvenue.webp" alt="" width="1400" height="844" loading="lazy" decoding="async" />
-                  </button>
-                  <button type="button" class="gallery-thumb" data-gallery-index="3" data-src="./projets/moodle/04-parcours-personnalise.webp" data-alt="Page présentant le parcours personnalisé du CIFOR, adapté aux choix de l’apprenant et conçu pour être accessible." data-caption="Présentation du parcours personnalisé" data-width="1400" data-height="860" aria-label="Afficher la capture 4 sur 7 : Présentation du parcours personnalisé" aria-pressed="false">
-                    <img src="./projets/moodle/04-parcours-personnalise.webp" alt="" width="1400" height="860" loading="lazy" decoding="async" />
-                  </button>
-                  <button type="button" class="gallery-thumb" data-gallery-index="4" data-src="./projets/moodle/05-profilage.webp" data-alt="Question de profilage : l’apprenant choisit sa priorité entre le terrain et le geste, le temps et la mobilité, ou l’analyse et les tendances." data-caption="Profilage des apprenants" data-width="1400" data-height="492" aria-label="Afficher la capture 5 sur 7 : Profilage des apprenants" aria-pressed="false">
-                    <img src="./projets/moodle/05-profilage.webp" alt="" width="1400" height="492" loading="lazy" decoding="async" />
-                  </button>
-                  <button type="button" class="gallery-thumb" data-gallery-index="5" data-src="./projets/moodle/06-podcast.webp" data-alt="Page « Apprendre en mobilité » présentant un podcast de six minutes, accessible sur ordinateur et sur smartphone." data-caption="Podcast pour apprendre en mobilité" data-width="1400" data-height="874" aria-label="Afficher la capture 6 sur 7 : Podcast pour apprendre en mobilité" aria-pressed="false">
-                    <img src="./projets/moodle/06-podcast.webp" alt="" width="1400" height="874" loading="lazy" decoding="async" />
-                  </button>
-                  <button type="button" class="gallery-thumb" data-gallery-index="6" data-src="./projets/moodle/07-infographie.webp" data-alt="Infographie interactive H5P comportant trois zones cliquables qui présentent des astuces pour apprendre en mobilité." data-caption="Infographie interactive H5P" data-width="1400" data-height="856" aria-label="Afficher la capture 7 sur 7 : Infographie interactive H5P" aria-pressed="false">
-                    <img src="./projets/moodle/07-infographie.webp" alt="" width="1400" height="856" loading="lazy" decoding="async" />
-                  </button>
-                </div>
-                <noscript>
-                  <ul class="gallery-noscript">
-                    <li><a href="./projets/moodle/01-accueil.webp">Accueil du module</a></li>
-                    <li><a href="./projets/moodle/02-verification-technique.webp">Onboarding : vérification technique</a></li>
-                    <li><a href="./projets/moodle/03-video-bienvenue.webp">Vidéo de bienvenue</a></li>
-                    <li><a href="./projets/moodle/04-parcours-personnalise.webp">Présentation du parcours personnalisé</a></li>
-                    <li><a href="./projets/moodle/05-profilage.webp">Profilage des apprenants</a></li>
-                    <li><a href="./projets/moodle/06-podcast.webp">Podcast pour apprendre en mobilité</a></li>
-                    <li><a href="./projets/moodle/07-infographie.webp">Infographie interactive H5P</a></li>
-                  </ul>
-                </noscript>
-              </figure>
-              <dl class="project-facts">
-                <div class="fact-context">
-                  <dt>Contexte</dt>
-                  <dd>Module e-learning conçu et intégré sur Moodle pour le CIFOR, un centre de formation fictif créé pour un projet universitaire. L'objectif est d'acculturer ses formateurs aux nouvelles technologies pédagogiques, sans remplacer leur expertise.</dd>
-                </div>
-                <div class="fact-role">
-                  <dt>Mon rôle</dt>
-                  <dd>Conceptrice et intégratrice du module, de la scénarisation du parcours jusqu'à la configuration des accès conditionnels et à l'intégration des ressources.</dd>
-                </div>
-                <div class="fact-context">
-                  <dt>Cahier des charges</dt>
-                  <dd>
-                    <p>Un module asynchrone de 60 minutes maximum, utilisable sur tous les écrans, léger pour les connexions limitées et conforme WCAG AA, pour trois personas :</p>
-                    <ul>
-                      <li>Marc, formateur expert du geste technique, peu à l'aise avec les LMS ;</li>
-                      <li>Léa, formatrice itinérante qui se forme surtout sur smartphone pendant ses trajets ;</li>
-                      <li>Amélie, néo-formatrice à l'aise avec le numérique mais en quête de légitimité terrain.</li>
-                    </ul>
-                  </dd>
-                </div>
-                <div class="fact-process">
-                  <dt>Démarche</dt>
-                  <dd>
-                    <p>Le module commence par un onboarding : vérification technique du matériel avec une vidéo interactive H5P, puis une vidéo de bienvenue téléchargeable avec sa transcription.</p>
-                    <p><strong>J'ai mis en place une étape de profilage.</strong> L'apprenant choisit sa priorité et une leçon Moodle l'oriente vers un parcours adapté :</p>
-                    <ul>
-                      <li><strong>Le Terrain / Le geste</strong> : vidéos sur la réalité augmentée et la réalité virtuelle, puis un drag &amp; drop H5P ;</li>
-                      <li><strong>Le Temps / La mobilité</strong> : podcast de 6 minutes téléchargeable et infographie interactive H5P ;</li>
-                      <li><strong>L'analyse / Les tendances</strong> : screencast sur l'adaptive learning, puis un quiz H5P d'analyse critique.</li>
-                    </ul>
-                    <p>Chaque média est téléchargeable avec sa transcription PDF. Le parcours se termine par une section « Évaluation &amp; Certification », débloquée selon l'achèvement des activités : boîte à outils téléchargeable, quiz final H5P (70 % requis), badge de certification et enquête de satisfaction.</p>
-                  </dd>
-                </div>
-                <div class="fact-tools">
-                  <dt>Outils</dt>
-                  <dd>Moodle (leçons, achèvement d'activités, restrictions d'accès, badges), H5P (vidéo interactive, quiz, drag &amp; drop, infographie), vidéo, podcast.</dd>
-                </div>
-                <div class="fact-result">
-                  <dt>Résultat</dt>
-                  <dd>Un parcours de 55 minutes, personnalisé selon les trois personas, accessible et utilisable en mobilité.</dd>
-                </div>
-              </dl>
+            <article class="card project-tile">
+              <a class="project-cover" href="./projets/cifor.html" tabindex="-1" aria-hidden="true">
+                <img src="./projets/moodle/01-accueil.webp" width="1388" height="453" alt="" loading="lazy" decoding="async" />
+              </a>
+              <div class="project-body">
+                <p class="project-kicker"><span class="project-org">Projet · CIFOR</span></p>
+                <h3><a href="./projets/cifor.html">Module e-learning sur Moodle</a></h3>
+                <p class="project-teaser">Module e-learning conçu et intégré sur Moodle pour le CIFOR, un centre de formation fictif.</p>
+                <ul class="tag-list">
+                  <li>Moodle</li>
+                  <li>H5P</li>
+                  <li>3 personas</li>
+                  <li>WCAG AA</li>
+                </ul>
+                <a class="case-cta" href="./projets/cifor.html">Voir l'étude de cas <span aria-hidden="true">→</span></a>
+              </div>
             </article>
 
-            <article class="card project-card project-audit" aria-labelledby="projet-audit">
-              <header class="project-head">
-                <p class="project-org">Formation Product Builder No-Code</p>
-                <h3 id="projet-audit">Audit d'alignement et mise en ligne d'une formation</h3>
-              </header>
-              <p class="gallery-intro">Extraits d'un module de la formation</p>
-              <figure class="moodle-gallery" data-gallery data-gallery-lightbox="Capture agrandie de l'audit de la formation Product Builder No-Code" aria-label="Galerie de l'audit de la formation Product Builder No-Code">
-                <a class="gallery-main" href="./projets/audit/01-module-api.webp" data-gallery-open>
-                  <img data-gallery-image src="./projets/audit/01-module-api.webp" width="1400" height="766" alt="Introduction du module « Connecter un service externe (API) », présentant le cas Horizon Matériel, la durée, le nombre de séances et d&#x27;activités, ainsi que le livret de l&#x27;apprenant." loading="lazy" decoding="async" />
-                  <span class="gallery-zoom" aria-hidden="true">Agrandir</span><span class="visually-hidden">Agrandir la capture</span>
-                </a>
-                <figcaption class="gallery-caption">
-                  <span aria-live="polite"><strong data-gallery-caption>Module : connecter un service externe (API)</strong> <span data-gallery-count>1 / 3</span></span>
-                  <span class="gallery-nav" hidden data-gallery-controls>
-                    <button type="button" data-gallery-prev aria-label="Capture précédente">&#8249;</button>
-                    <button type="button" data-gallery-next aria-label="Capture suivante">&#8250;</button>
-                  </span>
-                </figcaption>
-                <div class="gallery-thumbs" hidden data-gallery-controls role="group" aria-label="Choisir une capture de la formation auditée">
-                  <button type="button" class="gallery-thumb" data-gallery-index="0" data-src="./projets/audit/01-module-api.webp" data-alt="Introduction du module « Connecter un service externe (API) », présentant le cas Horizon Matériel, la durée, le nombre de séances et d&#x27;activités, ainsi que le livret de l&#x27;apprenant." data-caption="Module : connecter un service externe (API)" data-width="1400" data-height="766" aria-label="Afficher la capture 1 sur 3 : Module : connecter un service externe (API)" aria-pressed="true">
-                    <img src="./projets/audit/01-module-api.webp" alt="" width="1400" height="766" loading="lazy" decoding="async" />
-                  </button>
-                  <button type="button" class="gallery-thumb" data-gallery-index="1" data-src="./projets/audit/02-pas-a-pas.webp" data-alt="Activité guidée « Pas à pas — Faire produire le message par n8n », avec un objectif, une première étape et un bloc de code accompagné du bouton Copier." data-caption="Pas à pas guidé avec code à copier" data-width="1400" data-height="771" aria-label="Afficher la capture 2 sur 3 : Pas à pas guidé avec code à copier" aria-pressed="false">
-                    <img src="./projets/audit/02-pas-a-pas.webp" alt="" width="1400" height="771" loading="lazy" decoding="async" />
-                  </button>
-                  <button type="button" class="gallery-thumb" data-gallery-index="2" data-src="./projets/audit/03-video-bienvenue.webp" data-alt="Vidéo de bienvenue dans la formation avec sous-titres et choix de la vitesse de lecture entre 0,75 et 1,5." data-caption="Vidéo de bienvenue sous-titrée avec vitesse de lecture réglable" data-width="1400" data-height="788" aria-label="Afficher la capture 3 sur 3 : Vidéo de bienvenue sous-titrée avec vitesse de lecture réglable" aria-pressed="false">
-                    <img src="./projets/audit/03-video-bienvenue.webp" alt="" width="1400" height="788" loading="lazy" decoding="async" />
-                  </button>
-                </div>
-                <noscript>
-                  <ul class="gallery-noscript">
-                    <li><a href="./projets/audit/01-module-api.webp">Module : connecter un service externe (API)</a></li>
-                    <li><a href="./projets/audit/02-pas-a-pas.webp">Pas à pas guidé avec code à copier</a></li>
-                    <li><a href="./projets/audit/03-video-bienvenue.webp">Vidéo de bienvenue sous-titrée avec vitesse de lecture réglable</a></li>
-                  </ul>
-                </noscript>
-              </figure>
-              <dl class="project-facts">
-                <div class="fact-context">
-                  <dt>Contexte</dt>
-                  <dd>Formation Product Builder No-Code livrée par un prestataire : 4 blocs de 11 modules chacun, à contrôler avant sa mise en ligne.</dd>
-                </div>
-                <div class="fact-role">
-                  <dt>Mon rôle</dt>
-                  <dd>Contrôle qualité et audit pédagogique de la formation, puis intégration sur le LMS.</dd>
-                </div>
-                <div class="fact-process">
-                  <dt>Démarche</dt>
-                  <dd>Analyse des 4 blocs et de leurs modules à partir du référentiel de compétences, rédaction d'un rapport d'alignement avec les ajustements et corrections à apporter, suivi de ces corrections avec le prestataire, puis paramétrage du package SCORM livré sur le LMS LearnWorlds.</dd>
-                </div>
-                <div class="fact-tools">
-                  <dt>Outils</dt>
-                  <dd>Référentiel de compétences, SCORM, LearnWorlds (LMS).</dd>
-                </div>
-                <div class="fact-result">
-                  <dt>Résultat</dt>
-                  <dd>Une formation de 44 modules alignée sur le référentiel de compétences, corrigée puis mise en ligne sur LearnWorlds.</dd>
-                </div>
-              </dl>
+            <article class="card project-tile">
+              <a class="project-cover" href="./projets/audit.html" tabindex="-1" aria-hidden="true">
+                <img src="./projets/audit/01-module-api.webp" width="1400" height="766" alt="" loading="lazy" decoding="async" />
+              </a>
+              <div class="project-body">
+                <p class="project-kicker"><span class="project-org">Formation Product Builder No-Code</span></p>
+                <h3><a href="./projets/audit.html">Audit d'alignement et mise en ligne d'une formation</a></h3>
+                <p class="project-teaser">Contrôle qualité et audit pédagogique, puis intégration sur le LMS.</p>
+                <ul class="tag-list">
+                  <li>4 blocs</li>
+                  <li>44 modules</li>
+                  <li>SCORM</li>
+                  <li>LearnWorlds</li>
+                </ul>
+                <a class="case-cta" href="./projets/audit.html">Voir l'étude de cas <span aria-hidden="true">→</span></a>
+              </div>
             </article>
           </div>
         </div>
@@ -366,25 +157,47 @@
 
       <section class="section" id="competences" aria-labelledby="competences-title">
         <div class="wrap">
-          <p class="section-kicker">Savoir-faire</p>
-          <h2 id="competences-title">Compétences</h2>
-          <ul class="skill-list">
-            <li>Ingénierie et conception pédagogique</li>
-            <li>Scénarisation pédagogique</li>
-            <li>Digital learning</li>
-            <li>Articulate Storyline</li>
-            <li>Articulate Rise</li>
-            <li>LearnWorlds</li>
-            <li>H5P</li>
-            <li>Moodle</li>
-            <li>SCORM</li>
-            <li>Vidéos de formation (HeyGen)</li>
-            <li>Audit qualité des formations</li>
-            <li>Référentiels RNCP</li>
-            <li>Suivi SMQ Qualiopi</li>
-            <li>Benchmark LMS et outils auteur</li>
-            <li>Gestion de projet</li>
-          </ul>
+          <div class="section-head">
+            <p class="section-kicker">Savoir-faire</p>
+            <h2 id="competences-title">Compétences</h2>
+          </div>
+          <div class="skill-grid">
+            <section class="card skill-card" aria-labelledby="skill-ingenierie">
+              <h3 id="skill-ingenierie">Ingénierie pédagogique</h3>
+              <ul>
+                <li>Ingénierie et conception pédagogique</li>
+                <li>Scénarisation pédagogique</li>
+                <li>Digital learning</li>
+              </ul>
+            </section>
+            <section class="card skill-card" aria-labelledby="skill-outils">
+              <h3 id="skill-outils">Outils auteur &amp; LMS</h3>
+              <ul>
+                <li>Articulate Storyline</li>
+                <li>Articulate Rise</li>
+                <li>LearnWorlds</li>
+                <li>H5P</li>
+                <li>Moodle</li>
+                <li>SCORM</li>
+                <li>Vidéos de formation (HeyGen)</li>
+              </ul>
+            </section>
+            <section class="card skill-card" aria-labelledby="skill-qualite">
+              <h3 id="skill-qualite">Qualité &amp; conformité</h3>
+              <ul>
+                <li>Audit qualité des formations</li>
+                <li>Référentiels RNCP</li>
+                <li>Suivi SMQ Qualiopi</li>
+                <li>Benchmark LMS et outils auteur</li>
+              </ul>
+            </section>
+            <section class="card skill-card" aria-labelledby="skill-projet">
+              <h3 id="skill-projet">Gestion de projet</h3>
+              <ul>
+                <li>Gestion de projet</li>
+              </ul>
+            </section>
+          </div>
         </div>
       </section>
 
@@ -421,43 +234,20 @@
         <div class="wrap contact-inner">
           <p class="section-kicker light">Échange</p>
           <h2 id="contact-title">Contact</h2>
-          <p>
-            Pour un projet de digital learning, un échange sur LinkedIn est le
-            moyen le plus simple de me joindre.
-          </p>
-          <a
-            class="btn btn-primary"
-            href="https://www.linkedin.com/in/moody-el-joussi/"
-            rel="noopener noreferrer"
-            target="_blank"
-            >Me contacter sur LinkedIn</a
-          >
+          <p>Pour un projet de digital learning, un échange sur LinkedIn est le moyen le plus simple de me joindre.</p>
+          <a class="btn btn-primary" href="https://www.linkedin.com/in/moody-el-joussi/" rel="noopener noreferrer" target="_blank">Me contacter sur LinkedIn</a>
         </div>
       </section>
     </main>
-
     <footer class="site-footer">
       <div class="wrap footer-inner">
         <p>Moody El Joussi · Ingénieure pédagogique digital learning</p>
-        <a
-          href="https://www.linkedin.com/in/moody-el-joussi/"
-          rel="noopener noreferrer"
-          target="_blank"
-          >LinkedIn</a
-        >
+        <nav class="footer-nav" aria-label="Pied de page">
+          <a href="./index.html#projets">Projets</a>
+          <a href="https://www.linkedin.com/in/moody-el-joussi/" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+        </nav>
       </div>
     </footer>
-  <dialog class="gallery-dialog" data-gallery-dialog aria-label="Capture agrandie du module Moodle">
-      <div class="gallery-dialog-bar">
-        <p data-dialog-caption aria-live="polite"></p>
-        <button type="button" data-dialog-close aria-label="Fermer la capture agrandie">Fermer ✕</button>
-      </div>
-      <img data-dialog-image alt="" />
-      <div class="gallery-dialog-nav">
-        <button type="button" data-dialog-prev>&#8249; Précédente</button>
-        <button type="button" data-dialog-next>Suivante &#8250;</button>
-      </div>
-    </dialog>
-  <script data-goatcounter="https://moodyel.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-</body>
+    <script data-goatcounter="https://moodyel.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  </body>
 </html>
