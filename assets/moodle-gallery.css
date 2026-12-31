@@ -57,3 +57,11 @@ body.gallery-lock{overflow:hidden}
  .project-cda .project-facts .fact-process{grid-column:1/-1}
  .project-cda .project-facts .fact-result{grid-column:auto}
 }
+
+.project-audit .gallery-thumbs{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(min-width:800px){
+ .project-audit .gallery-thumbs{grid-template-columns:repeat(3,minmax(0,180px))}
+ .project-audit .project-facts{grid-template-columns:1fr 1fr;gap:1.2rem 1.6rem}
+ .project-audit .project-facts .fact-process{grid-column:1/-1}
+ .project-audit .project-facts .fact-result{grid-column:auto}
+}
